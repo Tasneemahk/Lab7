@@ -8,10 +8,10 @@ public class Array {
 	public void setArray(int[] v) {
 		B=v;
 	}
-	public int OCCUR(int key) {
+	public int OCCUR(int k) {
 		int count = 0;
 		for (int i = 0; i < B.length; i++) {
-			if(B[i]==key) {
+			if(B[i]==k) {
 				count++;
 			}
 		}
